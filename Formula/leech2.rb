@@ -6,13 +6,13 @@ class Leech2 < Formula
   depends_on :macos
 
   on_arm do
-    url "https://github.com/larsewi/leech2/releases/download/v7.2.0/leech2-7.2.0-macos-aarch64.tar.gz"
-    sha256 "36a57460bafdd2419f9ccdccc70eda0f4042767ce3a50253a0b1a08c4208f2c1"
+    url "https://github.com/larsewi/leech2/releases/download/v7.3.0/leech2-7.3.0-macos-aarch64.tar.gz"
+    sha256 "e9cd3d19a7773568ece2b12f3034f1c591713c97b2b5f6fa16dc357dce10a84b"
   end
 
   on_intel do
-    url "https://github.com/larsewi/leech2/releases/download/v7.2.0/leech2-7.2.0-macos-x86_64.tar.gz"
-    sha256 "94bde921f0eea41d630565e72a0caeb0371a21c835c0640ccfa772128592a81e"
+    url "https://github.com/larsewi/leech2/releases/download/v7.3.0/leech2-7.3.0-macos-x86_64.tar.gz"
+    sha256 "9d01afccd710cf36dd6d91ca742da002cc6cb8a5207d7743790b7657a4fe47f4"
   end
 
   livecheck do
